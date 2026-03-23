@@ -13,7 +13,7 @@ Certifique-se de ter o Node.js instalado em seu sistema antes de executar este a
 1. Clone o repositório para o seu diretório local:
 
 ```shell
-git clone <URL do repositório>
+git clone <URL do repositórioo>
 ```
 
 2. Navegue até o diretório do projeto:
